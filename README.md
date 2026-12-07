@@ -1,6 +1,6 @@
 # Pick-n-Place manipulation using 7-DOF Panda robot arm
 
-This repository contains the implementation of a robotic perception and manipulation system that detects, classifies, and manipulates shapes in a simulated Gazebo environment using a Franka Emika Panda robot arm.
+This repository contains the implementation of a robotic perception and manipulation system that detects, classifies, and manipulates shapes in a simulated Gazebo environment using a Franka Emika Panda robot arm and this is a team coursework for UCL MSc Robotics & AI.
 
 ## Project Overview
 
